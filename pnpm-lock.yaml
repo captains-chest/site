@@ -3150,8 +3150,8 @@ packages:
     resolution: {integrity: sha512-/5N/P4Lrh0p/mDwlDRi7Y1+P2o/OyzZI3l6Iz1Ov6XXwwm1y3RlZLuo3gVgML99djrEDtV980bBxSuOeHLk8ww==}
     engines: {node: '>= 20'}
 
-  glob@14.0.4:
-    resolution: {integrity: sha512-mMiwNKoJZ4HAIRVJxotO6LsNRReA30gQwP9E2/p94tfLv+jygCNpKDjhhSL6OLY6LE371EZm5EAf7RpYuUqlsw==}
+  glob@14.0.7:
+    resolution: {integrity: sha512-ob8P0VbyEjcLG2ycNYmzYhZj65kkcN5b7tt5moGhTq3rkXtuU8MB+i0GIzPtLnSHVF2DkK4M+nQRojDvsOGVJw==}
     engines: {node: 18 || 20 || >=22}
 
   glob@7.2.3:
@@ -6074,7 +6074,7 @@ snapshots:
     dependencies:
       '@sentry/core': 11.11.0
       dotenv: 17.4.2
-      glob: 14.0.4
+      glob: 14.0.7
       magic-string: 1.4.3
       oxc-parser: 0.152.0
       sentry: 0.45.0
@@ -7104,7 +7104,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  glob@14.0.4:
+  glob@14.0.7:
     dependencies:
       minimatch: 11.0.5
       minipass: 7.1.3
