@@ -21,13 +21,13 @@
   "private": true,
   "packageManager": "pnpm@12.10.1",
   "dependencies": {
-    "@angular/common": "^22.3.0",
-    "@angular/compiler": "^22.3.0",
-    "@angular/core": "^22.3.0",
-    "@angular/forms": "^22.3.0",
-    "@angular/platform-browser": "^22.3.0",
-    "@angular/platform-server": "^22.3.0",
-    "@angular/router": "^22.3.0",
+    "@angular/common": "^22.3.2",
+    "@angular/compiler": "^22.3.2",
+    "@angular/core": "^22.3.2",
+    "@angular/forms": "^22.3.2",
+    "@angular/platform-browser": "^22.3.2",
+    "@angular/platform-server": "^22.3.2",
+    "@angular/router": "^22.3.2",
     "@angular/ssr": "^22.3.0",
     "@captains-chest/material-symbols-rounded-icons": "^3.1.0",
     "rxjs": "~7.8.0",
@@ -36,15 +36,15 @@
   "devDependencies": {
     "@angular/build": "^22.3.0",
     "@angular/cli": "^22.3.0",
-    "@angular/compiler-cli": "^22.3.0",
+    "@angular/compiler-cli": "^22.3.2",
     "@lhci/cli": "~0.16.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "axe-core": "^4.14.1",
-    "marked": "^18.2.1",
+    "marked": "^18.4.0",
     "puppeteer-core": "^25.18.1",
     "typescript": "~6.0.2",
     "vite-plus": "catalog:",
-    "vnu-jar": "^26.11.19",
-    "wrangler": "^4.165.0"
+    "vnu-jar": "^26.11.28",
+    "wrangler": "^4.171.0"
   }
 }
