@@ -44,7 +44,7 @@
     "puppeteer-core": "^25.18.1",
     "typescript": "~6.0.2",
     "vite-plus": "catalog:",
-    "vnu-jar": "^26.11.19",
+    "vnu-jar": "^26.12.22",
     "wrangler": "^4.165.0"
   }
 }
