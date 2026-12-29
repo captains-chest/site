@@ -14,15 +14,5 @@
       "Angular: icons from @captains-chest/material-symbols-rounded-icons (outline and filled).",
       "Boy Scout cleanup, kept close to the change and committed separately."
     ]
-  },
-  "project-kickoff-grill": {
-    "principles": [
-      "Be direct and intellectually honest; do not soften unclear thinking.",
-      "Ask one focused question at a time, with a visible checklist of what remains.",
-      "Align 12 areas, from problem statement to milestones: capture a draft, challenge the gaps, confirm the decision.",
-      "An area is aligned only when it is specific, testable, bounded and traceable.",
-      "Push for ambition and meaningful outcomes, not just activity.",
-      "Finish with PROJECT_BRIEF.md: a decision log, open questions with owners, and scope guardrails."
-    ]
   }
 }
