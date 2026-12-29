@@ -1,9 +1,9 @@
 [
   {
-    "slug": "force-clarity",
-    "title": "Clarity is forced, not hoped for",
-    "summary": "Vague answers get challenged until they are specific, testable, bounded and traceable. Contradictions are called out immediately, and work does not move on until each area meets the bar.",
-    "sources": ["project-kickoff-grill"]
+    "slug": "keep-it-simple",
+    "title": "Keep it simple",
+    "summary": "Start from the simplest solution that fully meets the requirement, and add nothing for a future that may not come. When a more complex solution looks better, it is put forward with its trade-offs, and choosing it is a deliberate decision each time.",
+    "sources": ["project-code-standards"]
   },
   {
     "slug": "pure-core",
@@ -22,12 +22,6 @@
     "title": "Standards apply only where they fit",
     "summary": "Map the work areas a change touches before choosing conventions. A technology's rules apply only to work in that technology, and established conventions are kept unless a migration is in scope.",
     "sources": ["project-code-standards"]
-  },
-  {
-    "slug": "decide-and-record",
-    "title": "Decide, then write it down",
-    "summary": "Every project starts with a brief: at least two credible options, a chosen architecture with its consequences, a decision log of what was chosen, rejected and deferred, and scope guardrails for later.",
-    "sources": ["project-kickoff-grill"]
   },
   {
     "slug": "modern-angular",

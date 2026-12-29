@@ -102,8 +102,7 @@ export const routes: Routes = [
     loadComponent: () => import('./school-way/school-way').then((m) => m.SchoolWay),
     title: `The Way · ${schoolName}`,
     data: meta({
-      description:
-        "Seven tenets of the Captain's Chest, each drawn from what its agent skills say.",
+      description: "Six tenets of the Captain's Chest, each drawn from what its agent skills say.",
       path: '/school/way',
       breadcrumbs: [home, school, { name: 'The Way', path: '/school/way' }],
     }),
